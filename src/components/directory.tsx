@@ -170,7 +170,7 @@ export function Directory({
               <div>
                 <strong>Starting small. Making every tool count.</strong>
                 <p>
-                  Explore tools for work, home and travel, including the Road Trip True Cost calculator.
+                  Eight useful tools for work, home, money and travel are ready, including Rent Affordability.
                 </p>
               </div>
               <Link href="/about">Meet AussieTools</Link>

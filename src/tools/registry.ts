@@ -1,3 +1,4 @@
+import { rentingSources } from "@/data/australia/renting";
 import { caravanSources } from "@/data/australia/caravan";
 import { energySources } from "@/data/australia/energy";
 import { employmentSources } from "@/data/australia/employment";
@@ -174,12 +175,12 @@ export const tools: Tool[] = [
     description: "Check what is left after essentials and your savings goal.",
     category: "money",
     icon: "wallet",
-    status: "planned",
-    featured: false,
+    status: "live",
+    featured: true,
     keywords: ["rent", "budget", "income"],
     relatedTools: ["energy-detective"],
-    lastUpdated: "",
-    sources: [],
+    lastUpdated: "2026-12-02",
+    sources: rentingSources,
   },
   {
     slug: "road-trip-cost",

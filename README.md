@@ -70,3 +70,7 @@ Accounts, database, AI, affiliates and paid features are intentionally deferred 
 ## Caravan Load Planner (v0.6)
 
 `/caravan-camping/caravan-load` adds packing items and water beyond a plate-tare or measured baseline, compares current/what-if quantities against an entered ATM up to 4,500kg, and shows a separate optional planning reserve. It is not towing approval and does not calculate GTM, towball mass, axle/tyre limits or tow-vehicle GVM/GCM. Download and clipboard exports are browser-only. Government sources checked 22 November 2026.
+
+## Rent Affordability (v0.8)
+
+`/money/rent-affordability` compares two weekly rents after entered take-home income, recurring/irregular costs, savings and an optional buffer. Includes household/share scope, pay-period conversion, income-drop scenario and separate bond/advance/moving cash. Advance rent and bond are not added to ongoing annual rent. No universal affordability cutoff, eligibility or tenancy-law calculation. Moneysmart sources checked 2 December 2026.

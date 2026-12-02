@@ -2213,3 +2213,9 @@ p {
 .caravan-caution { border-left: 3px solid #bd9f33; padding: 15px; background: #fff8da; }
 @media(max-width:950px){.caravan-item{grid-template-columns:1fr 1fr;}.caravan-item .employee-select{grid-column:1 / -1;}}
 @media(max-width:600px){.caravan-start-grid{grid-template-columns:1fr;}.caravan-item{padding:18px;gap:14px;}}
+
+.rent-common { padding: 30px; margin: 28px 0; }
+.rent-common h2 { margin-bottom: 20px; }
+.rent-field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-top: 24px; }
+.rent-options-title { margin: 32px 0 24px; }
+@media(max-width:650px){.rent-field-grid{grid-template-columns:1fr;}.rent-common{padding:20px;}}
