@@ -74,3 +74,7 @@ Accounts, database, AI, affiliates and paid features are intentionally deferred 
 ## Rent Affordability (v0.8)
 
 `/money/rent-affordability` compares two weekly rents after entered take-home income, recurring/irregular costs, savings and an optional buffer. Includes household/share scope, pay-period conversion, income-drop scenario and separate bond/advance/moving cash. Advance rent and bond are not added to ongoing annual rent. No universal affordability cutoff, eligibility or tenancy-law calculation. Moneysmart sources checked 2 December 2026.
+
+## Flooring Materials (v0.9)
+
+`/home/renovation-materials` estimates flooring packs for non-overlapping rectangular areas, deductions, waste and optional spares. Two product options compare pack prices and accessory/delivery/installation allowances. Integer scaled-area arithmetic avoids floating-point over-ordering at exact pack boundaries. Dimensions, deductions and pack coverage use up to 3 decimals; prices and waste use up to 2. One product per option across all areas; no board layout or installation model. Sources checked 3 December 2026.

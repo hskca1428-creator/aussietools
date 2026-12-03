@@ -97,7 +97,7 @@ export function Footer() {
       </div>
       <div className="container footer-bottom">
         <span>Built for Australian life.</span>
-        <span>© {new Date().getFullYear()} AussieTools · v0.8</span>
+        <span>© {new Date().getFullYear()} AussieTools · v0.9</span>
       </div>
     </footer>
   );

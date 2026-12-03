@@ -2219,3 +2219,11 @@ p {
 .rent-field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-top: 24px; }
 .rent-options-title { margin: 32px 0 24px; }
 @media(max-width:650px){.rent-field-grid{grid-template-columns:1fr;}.rent-common{padding:20px;}}
+
+.flooring-rooms { display: grid; gap: 20px; margin: 24px 0; }
+.flooring-room { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr auto; gap: 16px; align-items: end; }
+.flooring-room .number-field { margin: 0; }
+.flooring-room input { min-width: 0; width: 100%; background: white; border: 1px solid #b8c7bb; border-radius: 6px; padding: 12px; font: inherit; }
+.flooring-planner .comparison-results ul { padding-left: 22px; line-height: 1.8; margin: 18px 0; }
+@media(max-width:950px){.flooring-room{grid-template-columns:1fr 1fr;}.flooring-room .employee-select{grid-column:1 / -1;}}
+@media(max-width:600px){.flooring-room{padding:18px;gap:14px;}}

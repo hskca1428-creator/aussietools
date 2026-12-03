@@ -22,9 +22,9 @@ export default function About() {
       </p>
       <h2>A useful place to start.</h2>
       <p>
-        Job Profit, Trade Business Toolkit, Job Comparison, Employee True Cost, Household Energy Detective, Caravan Load Planner, Road Trip True Cost and Rent Affordability are ready to use.
+        Job Profit, Trade Business Toolkit, Job Comparison, Employee True Cost, Household Energy Detective, Caravan Load Planner, Road Trip True Cost, Rent Affordability and Flooring Materials are ready to use.
         Check a job, prepare a quote or invoice, define your scope and draft a
-        client email, budget for a road trip, or compare rent budgets.
+        client email, budget for a road trip, compare rent budgets, or plan flooring packs.
       </p>
       <h2>Show the working.</h2>
       <p>

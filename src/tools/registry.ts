@@ -1,3 +1,4 @@
+import { flooringSources } from "@/data/australia/flooring";
 import { rentingSources } from "@/data/australia/renting";
 import { caravanSources } from "@/data/australia/caravan";
 import { energySources } from "@/data/australia/energy";
@@ -214,19 +215,19 @@ export const tools: Tool[] = [
   },
   {
     slug: "renovation-materials",
-    title: "Renovation Project Calculator",
+    title: "Flooring Materials Calculator",
     shortTitle: "Renovation materials",
     question: "How much flooring should you buy?",
     description:
       "Work out materials, waste and costs before you hit the shops.",
     category: "home",
     icon: "ruler",
-    status: "planned",
-    featured: false,
+    status: "live",
+    featured: true,
     keywords: ["flooring", "packs", "renovation"],
     relatedTools: ["job-profit-calculator"],
-    lastUpdated: "",
-    sources: [],
+    lastUpdated: "2026-12-03",
+    sources: flooringSources,
   },
   {
     slug: "sole-trader-split",

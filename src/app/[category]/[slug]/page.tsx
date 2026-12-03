@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { tools, categories, toolPath } from "@/tools/registry";
 import { TradeToolkit } from "@/components/trade-toolkit";
+import { FlooringPlanner } from "@/components/flooring-planner";
 import { RentAffordability } from "@/components/rent-affordability";
 import { RoadTrip } from "@/components/road-trip";
 import { CaravanLoad } from "@/components/caravan-load";
@@ -63,7 +64,7 @@ export default async function ToolPage({
           <div className="eyebrow green">{tool.title}</div>
           <h1>{tool.question}</h1>
           <p>
-            {(tool.slug === "job-comparison" || tool.slug === "employee-true-cost" || tool.slug === "energy-detective" || tool.slug === "caravan-load" || tool.slug === "road-trip-cost" || tool.slug === "rent-affordability")
+            {(tool.slug === "job-comparison" || tool.slug === "employee-true-cost" || tool.slug === "energy-detective" || tool.slug === "caravan-load" || tool.slug === "road-trip-cost" || tool.slug === "rent-affordability" || tool.slug === "renovation-materials")
               ? tool.description
               : tool.slug === "trade-toolkit"
               ? "A practical workspace for your next job. Price it, put it in writing and keep things moving."
@@ -82,14 +83,14 @@ export default async function ToolPage({
               name: tool.title,
               description: tool.description,
               url: absoluteUrl(toolPath(tool)),
-              applicationCategory: ["energy-detective", "caravan-load", "road-trip-cost", "rent-affordability"].includes(tool.slug) ? "UtilitiesApplication" : "BusinessApplication",
+              applicationCategory: ["energy-detective", "caravan-load", "road-trip-cost", "rent-affordability", "renovation-materials"].includes(tool.slug) ? "UtilitiesApplication" : "BusinessApplication",
               operatingSystem: "Web",
               offers: { "@type": "Offer", price: 0, priceCurrency: "AUD" },
               isAccessibleForFree: true,
               inLanguage: "en-AU",
             }}
           />
-          {tool.slug === "rent-affordability" ? <RentAffordability /> : tool.slug === "road-trip-cost" ? <RoadTrip /> : tool.slug === "caravan-load" ? <CaravanLoad /> : tool.slug === "energy-detective" ? <EnergyDetective /> : tool.slug === "employee-true-cost" ? <EmployeeCost /> : tool.slug === "job-comparison" ? <JobComparison /> : <>
+          {tool.slug === "renovation-materials" ? <FlooringPlanner /> : tool.slug === "rent-affordability" ? <RentAffordability /> : tool.slug === "road-trip-cost" ? <RoadTrip /> : tool.slug === "caravan-load" ? <CaravanLoad /> : tool.slug === "energy-detective" ? <EnergyDetective /> : tool.slug === "employee-true-cost" ? <EmployeeCost /> : tool.slug === "job-comparison" ? <JobComparison /> : <>
             {tool.slug === "trade-toolkit" ? (
               <TradeToolkit />
             ) : (

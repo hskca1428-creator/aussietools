@@ -170,7 +170,7 @@ export function Directory({
               <div>
                 <strong>Starting small. Making every tool count.</strong>
                 <p>
-                  Eight useful tools for work, home, money and travel are ready, including Rent Affordability.
+                  Nine useful tools for work, home, money and travel are ready, including Flooring Materials.
                 </p>
               </div>
               <Link href="/about">Meet AussieTools</Link>
