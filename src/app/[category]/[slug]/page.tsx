@@ -1,3 +1,4 @@
+import { FifoComparison } from "@/components/fifo-comparison";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -64,7 +65,7 @@ export default async function ToolPage({
           <div className="eyebrow green">{tool.title}</div>
           <h1>{tool.question}</h1>
           <p>
-            {(tool.slug === "job-comparison" || tool.slug === "employee-true-cost" || tool.slug === "energy-detective" || tool.slug === "caravan-load" || tool.slug === "road-trip-cost" || tool.slug === "rent-affordability" || tool.slug === "renovation-materials")
+            {(tool.slug === "fifo-comparison" || tool.slug === "job-comparison" || tool.slug === "employee-true-cost" || tool.slug === "energy-detective" || tool.slug === "caravan-load" || tool.slug === "road-trip-cost" || tool.slug === "rent-affordability" || tool.slug === "renovation-materials")
               ? tool.description
               : tool.slug === "trade-toolkit"
               ? "A practical workspace for your next job. Price it, put it in writing and keep things moving."
@@ -90,7 +91,7 @@ export default async function ToolPage({
               inLanguage: "en-AU",
             }}
           />
-          {tool.slug === "renovation-materials" ? <FlooringPlanner /> : tool.slug === "rent-affordability" ? <RentAffordability /> : tool.slug === "road-trip-cost" ? <RoadTrip /> : tool.slug === "caravan-load" ? <CaravanLoad /> : tool.slug === "energy-detective" ? <EnergyDetective /> : tool.slug === "employee-true-cost" ? <EmployeeCost /> : tool.slug === "job-comparison" ? <JobComparison /> : <>
+          {tool.slug === "fifo-comparison" ? <FifoComparison /> : tool.slug === "renovation-materials" ? <FlooringPlanner /> : tool.slug === "rent-affordability" ? <RentAffordability /> : tool.slug === "road-trip-cost" ? <RoadTrip /> : tool.slug === "caravan-load" ? <CaravanLoad /> : tool.slug === "energy-detective" ? <EnergyDetective /> : tool.slug === "employee-true-cost" ? <EmployeeCost /> : tool.slug === "job-comparison" ? <JobComparison /> : <>
             {tool.slug === "trade-toolkit" ? (
               <TradeToolkit />
             ) : (

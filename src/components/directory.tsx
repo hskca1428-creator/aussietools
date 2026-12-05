@@ -170,7 +170,7 @@ export function Directory({
               <div>
                 <strong>Starting small. Making every tool count.</strong>
                 <p>
-                  Nine useful tools for work, home, money and travel are ready, including Flooring Materials.
+                  Ten useful tools for work, home, money and travel are ready, including the FIFO Job Comparator.
                 </p>
               </div>
               <Link href="/about">Meet AussieTools</Link>

@@ -2227,3 +2227,5 @@ p {
 .flooring-planner .comparison-results ul { padding-left: 22px; line-height: 1.8; margin: 18px 0; }
 @media(max-width:950px){.flooring-room{grid-template-columns:1fr 1fr;}.flooring-room .employee-select{grid-column:1 / -1;}}
 @media(max-width:600px){.flooring-room{padding:18px;gap:14px;}}
+
+.fifo-cycle-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0}.fifo-cycle{padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:16px}.fifo-cycle-bar{display:flex;gap:3px;height:22px;margin:16px 0;border-radius:5px;overflow:hidden}.fifo-cycle-bar span:nth-child(1){background:var(--green)}.fifo-cycle-bar span:nth-child(2){background:var(--yellow)}.fifo-cycle-bar span:nth-child(3){background:#c6dacf}.fifo-cycle p{font-size:14px}.fifo-cycle-bar span{min-width:0}@media(max-width:650px){.fifo-cycle-grid{grid-template-columns:1fr}}

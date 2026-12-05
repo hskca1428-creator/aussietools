@@ -1,3 +1,4 @@
+import { fifoSources } from "@/data/australia/fifo";
 import { flooringSources } from "@/data/australia/flooring";
 import { rentingSources } from "@/data/australia/renting";
 import { caravanSources } from "@/data/australia/caravan";
@@ -146,12 +147,12 @@ export const tools: Tool[] = [
     description: "Compare income with hours worked and days away from home.",
     category: "work",
     icon: "briefcase",
-    status: "planned",
-    featured: false,
+    status: "live",
+    featured: true,
     keywords: ["fifo", "roster", "mining"],
     relatedTools: ["job-comparison"],
-    lastUpdated: "",
-    sources: [],
+    lastUpdated: "2026-12-05",
+    sources: fifoSources,
   },
   {
     slug: "energy-detective",

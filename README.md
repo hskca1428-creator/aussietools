@@ -78,3 +78,6 @@ Accounts, database, AI, affiliates and paid features are intentionally deferred 
 ## Flooring Materials (v0.9)
 
 `/home/renovation-materials` estimates flooring packs for non-overlapping rectangular areas, deductions, waste and optional spares. Two product options compare pack prices and accessory/delivery/installation allowances. Integer scaled-area arithmetic avoids floating-point over-ordering at exact pack boundaries. Dimensions, deductions and pack coverage use up to 3 decimals; prices and waste use up to 2. One product per option across all areas; no board layout or installation model. Sources checked 3 December 2026.
+
+### FIFO Job Comparator · v0.10
+Live at /work/fifo-comparison. Compares two repeating on/off rosters using independent annual take-home pay, travel within time off, weeks outside the roster and unreimbursed costs. Uses 365-day averages with fractional cycles; no tax, payroll or compliance calculation. Copy omits individual pay; full text download includes inputs.
