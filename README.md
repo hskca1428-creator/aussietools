@@ -81,3 +81,6 @@ Accounts, database, AI, affiliates and paid features are intentionally deferred 
 
 ### FIFO Job Comparator · v0.10
 Live at /work/fifo-comparison. Compares two repeating on/off rosters using independent annual take-home pay, travel within time off, weeks outside the roster and unreimbursed costs. Uses 365-day averages with fractional cycles; no tax, payroll or compliance calculation. Copy omits individual pay; full text download includes inputs.
+
+### Sole Trader Money Splitter · v0.11
+Live at /money/sole-trader-split. Cash receipt allocation with zero, fully taxable 10%-inclusive or actual mixed GST; full collected GST held without credits. Expenses are cash allocations including supplier GST. Tax and optional personal super percentages apply independently to positive cash after GST and expenses; fixed buffer is separate. Cents reconcile and over-allocation remains a shortfall. No actual tax, BAS, deduction, super obligation or withdrawal recommendation. Inputs in memory only; exports contain financial amounts.

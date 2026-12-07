@@ -24,7 +24,7 @@ export function ToolCard({ tool }: { tool: Tool }) {
           {tool.status === "live"
             ? tool.slug === "trade-toolkit"
               ? "Open toolkit"
-              : tool.slug === "fifo-comparison" ? "Compare FIFO rosters" : tool.slug === "job-comparison" ? "Compare jobs" : tool.slug === "employee-true-cost" ? "Budget a hire" : tool.slug === "energy-detective" ? "Check energy costs" : tool.slug === "caravan-load" ? "Plan your load" : tool.slug === "road-trip-cost" ? "Budget your trip" : tool.slug === "rent-affordability" ? "Compare rent budgets" : tool.slug === "renovation-materials" ? "Plan flooring packs" : "Check your job"
+              : tool.slug === "sole-trader-split" ? "Plan your money split" : tool.slug === "fifo-comparison" ? "Compare FIFO rosters" : tool.slug === "job-comparison" ? "Compare jobs" : tool.slug === "employee-true-cost" ? "Budget a hire" : tool.slug === "energy-detective" ? "Check energy costs" : tool.slug === "caravan-load" ? "Plan your load" : tool.slug === "road-trip-cost" ? "Budget your trip" : tool.slug === "rent-affordability" ? "Compare rent budgets" : tool.slug === "renovation-materials" ? "Plan flooring packs" : "Check your job"
             : "See what’s planned"}{" "}
           <span aria-hidden="true">↗</span>
         </strong>

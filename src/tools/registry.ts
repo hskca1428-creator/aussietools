@@ -1,3 +1,4 @@
+import { moneySplitSources } from "@/data/australia/money-split";
 import { fifoSources } from "@/data/australia/fifo";
 import { flooringSources } from "@/data/australia/flooring";
 import { rentingSources } from "@/data/australia/renting";
@@ -238,12 +239,12 @@ export const tools: Tool[] = [
     description: "Set aside reserves for GST, tax, super and expenses.",
     category: "money",
     icon: "wallet",
-    status: "planned",
-    featured: false,
+    status: "live",
+    featured: true,
     keywords: ["tax", "gst", "sole trader"],
     relatedTools: ["job-profit-calculator"],
-    lastUpdated: "",
-    sources: [],
+    lastUpdated: "2026-12-07",
+    sources: moneySplitSources,
   },
 ];
 export const toolPath = (tool: Tool) => `/${tool.category}/${tool.slug}`;

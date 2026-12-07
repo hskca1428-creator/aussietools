@@ -170,7 +170,7 @@ export function Directory({
               <div>
                 <strong>Starting small. Making every tool count.</strong>
                 <p>
-                  Ten useful tools for work, home, money and travel are ready, including the FIFO Job Comparator.
+                  Eleven useful tools for work, home, money and travel are ready, including the Sole Trader Money Splitter.
                 </p>
               </div>
               <Link href="/about">Meet AussieTools</Link>
