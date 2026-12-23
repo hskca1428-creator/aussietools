@@ -22,9 +22,9 @@ export default function About() {
       </p>
       <h2>A useful place to start.</h2>
       <p>
-        Job Profit, Trade Business Toolkit, Job Comparison, Employee True Cost, Household Energy Detective, Caravan Load Planner, Road Trip True Cost, Rent Affordability, Flooring Materials, the FIFO Job Comparator and the Sole Trader Money Splitter are ready to use.
+        Job Profit, Trade Business Toolkit, Job Comparison, Employee True Cost, Household Energy Detective, Caravan Load Planner, Road Trip True Cost, Rent Affordability, Flooring Materials, the FIFO Job Comparator, the Sole Trader Money Splitter and the Small Business Cash Flow Planner are ready to use.
         Check a job, prepare a quote or invoice, define your scope and draft a
-        client email, budget for a road trip, compare rent budgets, plan flooring packs, compare FIFO rosters, or allocate a sole-trader payment.
+        client email, budget for a road trip, compare rent budgets, plan flooring packs, compare FIFO rosters, allocate a sole-trader payment, or forecast cash over the next 13 weeks.
       </p>
       <h2>Show the working.</h2>
       <p>

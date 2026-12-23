@@ -170,7 +170,7 @@ export function Directory({
               <div>
                 <strong>Starting small. Making every tool count.</strong>
                 <p>
-                  Eleven useful tools for work, home, money and travel are ready, including the Sole Trader Money Splitter.
+                  Twelve useful tools for work, home, money and travel are ready, including the Small Business Cash Flow Planner.
                 </p>
               </div>
               <Link href="/about">Meet AussieTools</Link>

@@ -84,3 +84,6 @@ Live at /work/fifo-comparison. Compares two repeating on/off rosters using indep
 
 ### Sole Trader Money Splitter · v0.11
 Live at /money/sole-trader-split. Cash receipt allocation with zero, fully taxable 10%-inclusive or actual mixed GST; full collected GST held without credits. Expenses are cash allocations including supplier GST. Tax and optional personal super percentages apply independently to positive cash after GST and expenses; fixed buffer is separate. Cents reconcile and over-allocation remains a shortfall. No actual tax, BAS, deduction, super obligation or withdrawal recommendation. Inputs in memory only; exports contain financial amounts.
+
+### Small Business Cash Flow Planner · v0.12
+Live at /business/cash-flow-planner. 91 calendar days in 13 seven-day periods from a user start. Dated one-off, 7-day and 14-day cash entries; customer receipts alone shift by 0–90 days in the late scenario. Reports opening/day-end minima and excluded or delayed-beyond-window occurrences. Uses integer cents and UTC calendar arithmetic. Local JSON export and validated preview/import; weekly results CSV and summary. Import requires format/version, limits and valid entries. No bank connection, tax calculation, storage or intraday/holiday clearing model.

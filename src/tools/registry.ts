@@ -1,3 +1,4 @@
+import { cashFlowSources } from "@/data/australia/cash-flow";
 import { moneySplitSources } from "@/data/australia/money-split";
 import { fifoSources } from "@/data/australia/fifo";
 import { flooringSources } from "@/data/australia/flooring";
@@ -245,6 +246,21 @@ export const tools: Tool[] = [
     relatedTools: ["job-profit-calculator"],
     lastUpdated: "2026-12-07",
     sources: moneySplitSources,
+  },
+  {
+    slug: "cash-flow-planner",
+    title: "Small Business Cash Flow Planner",
+    shortTitle: "Cash flow planner",
+    question: "Will your cash cover the next 13 weeks?",
+    description: "Forecast receipts, payments and cash gaps—and test what happens when customers pay late.",
+    category: "business",
+    icon: "wallet",
+    status: "live",
+    featured: true,
+    keywords: ["cash flow", "forecast", "13 week", "invoices", "late payment", "business budget"],
+    relatedTools: ["sole-trader-split", "job-profit-calculator", "employee-true-cost"],
+    lastUpdated: "2026-12-23",
+    sources: cashFlowSources,
   },
 ];
 export const toolPath = (tool: Tool) => `/${tool.category}/${tool.slug}`;
